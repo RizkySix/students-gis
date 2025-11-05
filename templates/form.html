@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Tambah Data Siswa</h2>
+
+<form method="POST">
+  <label>Nama:</label><br>
+  <input type="text" name="nama" required><br><br>
+
+  <label>Jenis Kelamin:</label><br>
+  <select name="jenis_kelamin" required>
+    <option value="laki-laki">Laki-laki</option>
+    <option value="perempuan">Perempuan</option>
+  </select><br><br>
+
+  <label>Alamat (opsional):</label><br>
+  <textarea name="alamat" rows="3" cols="40" placeholder="Contoh: Dekat Pura Desa Kukuh"></textarea><br><br>
+
+  <label>Latitude:</label><br>
+  <input type="text" name="latitude" placeholder="-8.512345" required><br><br>
+
+  <label>Longitude:</label><br>
+  <input type="text" name="longitude" placeholder="115.213456" required><br><br>
+
+  <button type="submit">Simpan</button>
+</form>
+
+<p style="margin-top:20px; font-size:14px; color:gray;">
+📍 <b>Cara mendapatkan koordinat:</b><br>
+1️⃣ Buka link lokasi yang dikirim orang tua di WhatsApp<br>
+2️⃣ Klik titik lokasi di Google Maps hingga muncul koordinat di atas layar (misal: <code>-8.512345, 115.213456</code>)<br>
+3️⃣ Salin angka tersebut dan tempel di kolom <b>Latitude</b> dan <b>Longitude</b> di atas
+</p>
+{% endblock %}
